@@ -1,3 +1,3 @@
 # Divya-
 This is my first git repository 
-Auther - Divya
+Auther - Divya yadav
